@@ -36,6 +36,10 @@
 *.exe
 *.out
 *.app
+*.dat
 
 # debug information files
 *.dwo
+
+# build
+/build
